@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Hood</title>
+    <link>https://hood.devbishal.com/appcast.xml</link>
+    <item>
+      <title>Hood 0.5</title>
+      <pubDate>Mon, 21 Dec 2026 17:02:07 +0000</pubDate>
+      <sparkle:version>0.5</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hood now updates itself. When a new version is out, the notch lets you know, and one click installs it.</p><p>Also: stronger license checks, and pasting into text fields works everywhere.</p>]]></description>
+      <enclosure url="https://hood.devbishal.com/updates/Hood-0.5.dmg" type="application/octet-stream" sparkle:edSignature="2L4LvKnQA9yIMJNBf7tv84zclvYYIOUw906KDD8ZWhhKdeNODchZDLwb14YxwrNRzJWuoOFSDGazg4f3URWXBw==" length="5454974" />
+    </item>
+  </channel>
+</rss>

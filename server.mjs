@@ -57,7 +57,7 @@ function send(res, status, body) {
   res.end(JSON.stringify(body));
 }
 
-async function file(req, res, path) {
+async function file(req, res, path, counted = true) {
   let full = join(ROOT, normalize(path).replace(/^(\.\.[/\\])+/, ''));
   let info = await stat(full).catch(() => null);
   if (info?.isDirectory()) {
@@ -80,7 +80,7 @@ async function file(req, res, path) {
   // Resumed downloads ask for a byte range; only the request that starts at byte 0 is a new download.
   const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range ?? '');
   const dmg = /^\/download\/(Hood-[\d.]+\.dmg)$/.exec(path);
-  if (dmg && req.method === 'GET' && (!range || range[1] === '0' || range[1] === '')) count(dmg[1]);
+  if (counted && dmg && req.method === 'GET' && (!range || range[1] === '0' || range[1] === '')) count(dmg[1]);
 
   if (range && ext === '.dmg') {
     const start = range[1] === '' ? Math.max(0, info.size - Number(range[2])) : Number(range[1]);
@@ -101,6 +101,8 @@ createServer(async (req, res) => {
   try {
     const path = decodeURIComponent(new URL(req.url ?? '/', 'http://x').pathname);
     if (path === '/api/stats') return stats(req, res);
+    // Sparkle downloads updates from /updates/: the same files as /download/, but not counted as new downloads.
+    if (/^\/updates\/Hood-[\d.]+\.dmg$/.test(path)) return await file(req, res, path.replace('/updates/', '/download/'), false);
     if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, {error: 'method not allowed'});
     await file(req, res, path);
   } catch (e) {
