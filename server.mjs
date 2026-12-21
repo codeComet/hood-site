@@ -5,7 +5,7 @@
 // Counts only: total, per day (Vienna time) and per version. Nothing about visitors.
 
 import {createReadStream} from 'node:fs';
-import {mkdir, readFile, rename, stat, writeFile} from 'node:fs/promises';
+import {mkdir, readdir, readFile, rename, stat, writeFile} from 'node:fs/promises';
 import {createServer} from 'node:http';
 import {extname, join, normalize} from 'node:path';
 
@@ -63,6 +63,17 @@ async function file(req, res, path, counted = true) {
   if (info?.isDirectory()) {
     full = join(full, 'index.html');
     info = await stat(full).catch(() => null);
+  }
+  // An old version's DMG (publish.sh keeps only the latest): send links shared earlier to the current one.
+  const old = /^\/(download|updates)\/Hood-[\d.]+\.dmg$/.exec(path);
+  if (!info && old) {
+    const [latest] = (await readdir(join(ROOT, 'download')).catch(() => []))
+      .filter((f) => /^Hood-[\d.]+\.dmg$/.test(f))
+      .sort((a, b) => b.localeCompare(a, undefined, {numeric: true}));
+    if (latest) {
+      res.writeHead(302, {Location: `/${old[1]}/${latest}`, 'Cache-Control': 'no-store'});
+      return res.end();
+    }
   }
   // Unknown paths get the app, which renders /thanks and /stats itself.
   if (!info) {
