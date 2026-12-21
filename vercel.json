@@ -1,3 +1,0 @@
-{
-  "rewrites": [{"source": "/thanks", "destination": "/index.html"}]
-}
