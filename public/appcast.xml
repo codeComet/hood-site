@@ -4,13 +4,13 @@
     <title>Hood</title>
     <link>https://hood.devbishal.com/appcast.xml</link>
     <item>
-      <title>Hood 0.5.1</title>
-      <pubDate>Mon, 21 Dec 2026 22:58:47 +0000</pubDate>
-      <sparkle:version>0.5.1</sparkle:version>
-      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <title>Hood 0.5.2</title>
+      <pubDate>Mon, 21 Dec 2026 23:09:51 +0000</pubDate>
+      <sparkle:version>0.5.2</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The music player now shows whatever is playing on your Mac, including YouTube and other videos in any browser, Podcasts and VLC. Play/pause and seeking work from the notch; next and previous dim when the page doesn&#39;t support them.</p>]]></description>
-      <enclosure url="https://hood.devbishal.com/updates/Hood-0.5.1.dmg" type="application/octet-stream" sparkle:edSignature="hhircIFFjyKOCkCMTsHUw4yxML54/cODNFpNQu7k4D2fDoy/+v/t8F/BWQ+ADxjirCsy32cfAGCcgDCVP1cgAg==" length="5476667" />
+      <description><![CDATA[<p>Translate now works out of the box with Apple&#39;s built-in translation on macOS 15 and later, with no key or account. OpenAI and Ollama are still one click away for other languages.</p><p>All your keys and accounts (Claude Code, GitHub, translation) now live together in Settings → Connections.</p>]]></description>
+      <enclosure url="https://hood.devbishal.com/updates/Hood-0.5.2.dmg" type="application/octet-stream" sparkle:edSignature="kVUBF/ZMRJw6tjJ/MpY+ihAhx2oS4BrDcD0EV6KF5hmldkE2pFLTcuB5Qs9Lt/iEfzI9ZrWM1uU5c2D1kzPZDg==" length="5526019" />
     </item>
   </channel>
 </rss>

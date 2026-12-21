@@ -7,9 +7,9 @@ export const brand = {
   name: 'Hood',
   wordmark: 'HOOD',
   email: 'hello@devbishal.com',
-  version: '0.5.1',
-  download: '/download/Hood-0.5.1.dmg',
-  downloadSize: '5.2 MB',
+  version: '0.5.2',
+  download: '/download/Hood-0.5.2.dmg',
+  downloadSize: '5.3 MB',
   buyUrl: 'https://buy.polar.sh/polar_cl_jKa7bXRnp392qfAVhmGb3NNxNgbNYX5hm5EHq2Lhd4F',
 };
 
@@ -99,7 +99,7 @@ export const download = {
     ['Days free', '14'],
     ['Tools', '19'],
     ['macOS', '14+'],
-    ['MB', '5.2'],
+    ['MB', '5.3'],
   ] as [string, string][],
   firstOpen: [
     'Open Hood from Applications. macOS says it can’t verify the app the first time.',
