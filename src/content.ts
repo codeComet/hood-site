@@ -1,0 +1,87 @@
+/**
+ * Every word on the page. Hood is a real app; nothing here is invented about
+ * customers or numbers.
+ */
+
+export const brand = {
+  name: 'Hood',
+  wordmark: 'HOOD',
+  email: 'hello@devbishal.com',
+  version: '0.4',
+  download: '/download/Hood-0.4.dmg',
+  downloadSize: '4.2 MB',
+};
+
+export const nav = [
+  {label: 'Tools', href: '#tools'},
+  {label: 'Your day', href: '#day'},
+  {label: 'Plans', href: '#plans'},
+  {label: 'Download', href: '#download'},
+];
+
+export const hero = {
+  title: 'HOOD',
+  kicker: 'The Swiss Army knife for your Mac’s notch',
+  veil: 'Your notch does nothing.',
+  scroll: 'Scroll to wake it up',
+  caption: 'Hover the notch. Nineteen tools fold out.',
+  site: 'MacBook Pro · macOS 14 or later',
+};
+
+export const intro = {
+  eyebrow: 'The tools',
+  heading: 'Nineteen tools, one notch.',
+  body: 'Music, meetings, your clipboard, your agents. Each one a hover away, and gone again the moment you move on.',
+};
+
+export const tools = [
+  {tag: 'Media', title: 'Now playing', body: 'Artwork, synced lyrics and transport for Music and Spotify.', image: '/media/hood/panel-media.webp'},
+  {tag: 'Calendar', title: 'Join the call', body: 'Your day at a glance, and a Join button for Zoom, Meet and Teams.', image: '/media/hood/panel-calendar.webp'},
+  {tag: '⌃⌥V', title: 'Clipboard history', body: 'Everything you copied, searchable. Pin snippets so they never go away.', image: '/media/hood/panel-clipboard.webp'},
+  {tag: 'Claude Code', title: 'Approve from the notch', body: 'See what your agent wants to run and allow or deny it in place.', image: '/media/hood/panel-ai.webp'},
+  {tag: 'Usage', title: 'AI usage meters', body: 'ChatGPT and Claude plan limits, with what’s left and when it resets.', image: '/media/hood/panel-usage.webp'},
+  {tag: 'Focus', title: 'Pomodoro', body: 'A ring timer that keeps counting beside the notch when it closes.', image: '/media/hood/panel-focus.webp'},
+  {tag: 'Health', title: 'Breaks & breathing', body: 'Daily rings for breaks, water and mindful minutes.', image: '/media/hood/panel-health.webp'},
+  {tag: 'Files', title: 'Drop actions', body: 'Drag files onto the notch to zip, convert, AirDrop or shelve them.', image: '/media/hood/panel-drop.webp'},
+  {tag: 'Windows', title: 'Snap layouts', body: 'Drag a window to the notch and drop it into halves, thirds or quarters.', image: '/media/hood/panel-snap.webp'},
+  {tag: 'Capture', title: 'Screenshots', body: 'Grab an area, keep every capture, click one to copy it again.', image: '/media/hood/panel-screenshots.webp'},
+];
+
+/** Four moments of a working day, drawn in order. */
+export const day = {
+  eyebrow: 'Your day',
+  heading: 'A day with Hood, 09:00 to 18:00.',
+  legs: [
+    {time: '09:00', minute: 0, title: 'Standup, joined', body: 'A minute before the call, the notch drops a Join button. One click and you’re in.', image: '/media/hood/drop-join.webp', h: 284, alt: 'The notch showing a Zoom call starting in 58 seconds with a Join button'},
+    {time: '11:30', minute: 150, title: 'Claude asks first', body: 'Your agent wants to run a command. You read it in the notch and press Allow.', image: '/media/hood/drop-approval.webp', h: 444, alt: 'The notch asking to approve a command Claude Code wants to run, with Deny and Allow buttons'},
+    {time: '14:00', minute: 300, title: 'That link from Tuesday', body: '⌃⌥V, type two letters, click. Pasted straight into the app you’re in.', image: '/media/hood/panel-clipboard.webp', h: 720, alt: 'Hood’s clipboard history open under the notch'},
+    {time: '16:30', minute: 450, title: 'One more focus block', body: 'A 25-minute timer ticks beside the notch while the music plays on.', image: '/media/hood/panel-focus.webp', h: 720, alt: 'Hood’s focus timer ring open under the notch'},
+  ],
+};
+
+export const plans = {
+  eyebrow: 'Plans',
+  heading: 'Try everything. Pay once.',
+  items: [
+    {name: 'Free trial', value: '14', unit: 'days', lines: ['Every tool unlocked', 'No account, no card', 'Works offline'], cta: 'Download the trial', href: '#download'},
+    // shortcut: points at the download until the Polar checkout exists; swap in the checkout URL then.
+    {name: 'License', value: '$20', unit: 'one time', lines: ['Pay once, no subscription', 'Every tool included', 'License key by email'], cta: 'Get Hood for $20', href: '#download', featured: true},
+  ],
+};
+
+export const download = {
+  eyebrow: 'Download',
+  heading: 'Wake up your notch.',
+  body: 'A universal app for Apple Silicon and Intel Macs. Drag it to Applications, open it, and move your pointer to the top of the screen.',
+  stats: [
+    ['Days free', '14'],
+    ['Tools', '19'],
+    ['macOS', '14+'],
+    ['MB', '4.2'],
+  ] as [string, string][],
+  firstOpen: [
+    'Open Hood from Applications. macOS says it can’t verify the app the first time.',
+    'Go to System Settings → Privacy & Security and click Open Anyway.',
+    'Move your pointer to the notch. That’s it.',
+  ],
+};
