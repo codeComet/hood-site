@@ -1,0 +1,47 @@
+# Hood
+
+> Hood is a macOS app that turns the MacBook notch into a toolbox. Move the pointer to the top of the screen and the notch opens into a panel with 19 tools (music with synced lyrics, a meeting Join button, clipboard history, Claude Code approvals, AI usage meters, a Pomodoro timer and more), then closes again when you move away. One-time purchase of $20 USD after a free 14-day trial.
+
+Hood is made by codeComet, a one-developer studio in Austria. It runs on macOS 14 Sonoma or later, on Apple Silicon and Intel Macs.
+
+## Product
+
+- [Hood home page](https://hood.devbishal.com/): what Hood does, a walkthrough of a working day, why Hood, pricing and download
+- [Download Hood 0.4](https://hood.devbishal.com/download/Hood-0.4.dmg): universal DMG, 4.2 MB, includes the 14-day trial
+- [Pricing](https://hood.devbishal.com/#plans): 14-day free trial with every tool, then a $20 one-time license
+
+## Tools
+
+- Now playing: artwork, synced lyrics and playback controls for Apple Music and Spotify
+- Join the call: the day's events, and a Join button for Zoom, Google Meet, Teams, Webex, FaceTime and more that drops down a minute before a meeting
+- Clipboard history: searchable history of everything copied, opened with Control-Option-V; pinned snippets never expire
+- Claude Code approvals: when Claude Code asks for permission, the notch shows the exact command with Allow, Deny and Always allow buttons, using Claude Code's PermissionRequest hook
+- AI usage meters: Claude and ChatGPT plan limits, what is left and when it resets
+- Pomodoro: a focus timer that keeps counting beside the notch when it closes
+- Breaks and breathing: daily rings for breaks, water and mindful minutes
+- Drop actions: drag files onto the notch to zip, convert, AirDrop or keep them on a shelf
+- Snap layouts: drag a window onto the notch and drop it into halves, thirds or quarters
+- Screenshots: capture an area, keep every capture, click one to copy it again
+- Also: calendar, weather, reminders sync, screen time, AirPods and device notices, agent alerts
+
+## Buying and licensing
+
+- Free trial: 14 days, every tool unlocked, no account and no card
+- License: $20 USD one-time payment, no subscription, sold through Polar (merchant of record; tax is added at checkout where it applies)
+- One license works on one Mac; it can be moved by choosing "Remove from this Mac" in Settings → License
+- The license key arrives by email; paste it in Settings → License and press Activate
+
+## Privacy
+
+- No account and no analytics in the app
+- Clipboard history and screen time stay on the Mac
+- API keys are stored in the macOS Keychain
+
+## Installing
+
+- Open the DMG and drag Hood to Applications
+- Hood is not yet notarized by Apple, so the first launch needs System Settings → Privacy & Security → Open Anyway
+
+## Contact
+
+- Email: hello@devbishal.com (support, license help and feature requests)
