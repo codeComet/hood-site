@@ -10,6 +10,7 @@ export const brand = {
   version: '0.4',
   download: '/download/Hood-0.4.dmg',
   downloadSize: '4.2 MB',
+  buyUrl: 'https://buy.polar.sh/polar_cl_jKa7bXRnp392qfAVhmGb3NNxNgbNYX5hm5EHq2Lhd4F',
 };
 
 export const nav = [
@@ -67,8 +68,7 @@ export const plans = {
   note: 'Prices in USD. Tax is added at checkout where it applies.',
   items: [
     {name: 'Free trial', value: '14', unit: 'days free', blurb: 'The full app, no strings.', lines: ['Every tool unlocked', 'No account, no card', 'Works offline'], cta: 'Download the trial', href: '#download'},
-    // shortcut: points at the download until the Polar checkout exists; swap in the checkout URL then.
-    {name: 'License', value: '$20', unit: 'one time', blurb: 'Keep Hood after the trial.', lines: ['Pay once, no subscription', 'Every tool included', 'License key by email'], cta: 'Get Hood for $20', href: '#download', featured: true},
+    {name: 'License', value: '$20', unit: 'one time', blurb: 'Keep Hood after the trial.', lines: ['Pay once, no subscription', 'Every tool included', 'One Mac per license, movable anytime', 'License key by email'], cta: 'Get Hood for $20', href: brand.buyUrl, featured: true},
   ],
 };
 
@@ -86,5 +86,21 @@ export const download = {
     'Open Hood from Applications. macOS says it can’t verify the app the first time.',
     'Go to System Settings → Privacy & Security and click Open Anyway.',
     'Move your pointer to the notch. That’s it.',
+  ],
+};
+
+/** /thanks: where Polar's checkout lands after a purchase. */
+export const thanks = {
+  eyebrow: 'Order complete',
+  heading: 'Thanks for buying Hood.',
+  body: 'Your license key is on its way from Polar to the email you used at checkout. It usually arrives within a minute; if it doesn’t, check your spam folder.',
+  steps: [
+    {title: 'Install Hood', body: 'Already using the trial? Skip this. Otherwise download Hood, drag it to Applications and open it.'},
+    {title: 'Open Settings → License', body: 'Hover the notch and click the gear, then choose License in the sidebar.'},
+    {title: 'Paste your key', body: 'Paste the key from the email and press Activate. That’s it, Hood is yours.'},
+  ],
+  notes: [
+    'One license works on one Mac. Moving to a new Mac? Choose “Remove from this Mac” in Settings → License first.',
+    'Lost your key or need help? Email hello@devbishal.com and include your order email.',
   ],
 };
