@@ -4,13 +4,13 @@
     <title>Hood</title>
     <link>https://hood.devbishal.com/appcast.xml</link>
     <item>
-      <title>Hood 0.5</title>
-      <pubDate>Mon, 21 Dec 2026 17:02:07 +0000</pubDate>
-      <sparkle:version>0.5</sparkle:version>
-      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <title>Hood 0.5.1</title>
+      <pubDate>Mon, 21 Dec 2026 22:58:47 +0000</pubDate>
+      <sparkle:version>0.5.1</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Hood now updates itself. When a new version is out, the notch lets you know, and one click installs it.</p><p>Also: stronger license checks, and pasting into text fields works everywhere.</p>]]></description>
-      <enclosure url="https://hood.devbishal.com/updates/Hood-0.5.dmg" type="application/octet-stream" sparkle:edSignature="2L4LvKnQA9yIMJNBf7tv84zclvYYIOUw906KDD8ZWhhKdeNODchZDLwb14YxwrNRzJWuoOFSDGazg4f3URWXBw==" length="5454974" />
+      <description><![CDATA[<p>The music player now shows whatever is playing on your Mac, including YouTube and other videos in any browser, Podcasts and VLC. Play/pause and seeking work from the notch; next and previous dim when the page doesn&#39;t support them.</p>]]></description>
+      <enclosure url="https://hood.devbishal.com/updates/Hood-0.5.1.dmg" type="application/octet-stream" sparkle:edSignature="hhircIFFjyKOCkCMTsHUw4yxML54/cODNFpNQu7k4D2fDoy/+v/t8F/BWQ+ADxjirCsy32cfAGCcgDCVP1cgAg==" length="5476667" />
     </item>
   </channel>
 </rss>
