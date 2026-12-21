@@ -15,7 +15,7 @@ const DATA = join(DATA_DIR, 'downloads.json');
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
   '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon',
-  '.woff2': 'font/woff2', '.txt': 'text/plain', '.dmg': 'application/x-apple-diskimage',
+  '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.dmg': 'application/x-apple-diskimage',
 };
 
 const day = (d = new Date()) => new Intl.DateTimeFormat('en-CA', {timeZone: 'Europe/Vienna'}).format(d);
@@ -71,6 +71,8 @@ async function file(req, res, path) {
   }
   const ext = extname(full);
   const headers = {'Content-Type': TYPES[ext] ?? 'application/octet-stream', 'Content-Length': info.size, 'Accept-Ranges': 'bytes'};
+  // The thank-you page and the dashboard stay out of search results.
+  if (/^\/(thanks|stats)\b/.test(path)) headers['X-Robots-Tag'] = 'noindex';
   if (path.startsWith('/assets/')) headers['Cache-Control'] = 'public, max-age=31536000, immutable';
   else if (ext === '.dmg') headers['Cache-Control'] = 'no-store'; // every download must reach this server to be counted
   else headers['Cache-Control'] = 'public, max-age=300';

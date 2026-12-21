@@ -16,13 +16,14 @@ export const brand = {
 export const nav = [
   {label: 'Tools', href: '#tools'},
   {label: 'Your day', href: '#day'},
+  {label: 'Why Hood', href: '#why'},
   {label: 'Plans', href: '#plans'},
   {label: 'Download', href: '#download'},
 ];
 
 export const hero = {
   title: 'HOOD',
-  kicker: 'The Swiss Army knife for your Mac’s notch',
+  kicker: 'The Swiss Army knife for your MacBook’s notch',
   veil: 'Your notch does nothing.',
   scroll: 'Scroll to wake it up',
   caption: 'Hover the notch. Nineteen tools fold out.',
@@ -60,6 +61,24 @@ export const day = {
     {time: '15:00', minute: 360, title: 'Still under the limit', body: 'ChatGPT and Claude plan limits in one glance, with what’s left and when it resets.', image: '/media/hood/panel-usage.webp', app: 'Safari', target: [0.5, 300], h: 720, alt: 'Hood’s AI usage meters under the notch', points: ['Claude and ChatGPT', 'What’s left', 'When it resets']},
     {time: '16:30', minute: 450, title: 'One more focus block', body: 'A 25-minute timer ticks beside the notch while the music plays on.', image: '/media/hood/panel-focus.webp', app: 'Notes', target: [0.335, 357], h: 720, alt: 'Hood’s focus timer ring open under the notch', points: ['25-minute Pomodoro', 'Keeps ticking when closed', 'Music plays on']},
   ],
+};
+
+/** Why pay for Hood when free notch apps exist: only things Hood really does. */
+export const why = {
+  eyebrow: 'Why Hood',
+  heading: 'There are free notch apps. Here’s what Hood does differently.',
+  reasons: [
+    {icon: '✓', title: 'Approve Claude Code in the notch', body: 'Not just a usage meter. See the exact command your agent wants to run and press Allow, Deny or Always allow without leaving what you’re doing.'},
+    {icon: '▶', title: 'Join the call from the notch', body: 'A minute before a meeting, a Join button drops down. Zoom, Meet, Teams, Webex, FaceTime and more, found in the event for you.'},
+    {icon: '⇡', title: 'The notch is the workspace', body: 'Drag a window onto it to snap into halves, thirds or quarters. Drop files on it to zip, convert, AirDrop or shelve them.'},
+    {icon: '◎', title: 'Small, focused, private', body: 'One app for the notch, not a hundred system tweaks. No account, no analytics. Runs on Apple Silicon and Intel Macs.'},
+  ],
+  feedback: {
+    heading: 'Got a feature in mind? Shoot it.',
+    body: 'Hood is built by one developer, and every release comes from what people ask for. Tell us what you’d put in your notch, or what bugs you about it.',
+    cta: 'Send your idea',
+    subject: 'Hood feature idea',
+  },
 };
 
 export const plans = {

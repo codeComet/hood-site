@@ -5,6 +5,7 @@ import {Download} from './components/Download';
 import {NotchStage} from './components/NotchStage';
 import {Plans} from './components/Plans';
 import {Tools} from './components/Tools';
+import {Why} from './components/Why';
 import {useReducedMotion} from './hooks/useReducedMotion';
 import {startScroll} from './lib/scroll';
 
@@ -19,6 +20,7 @@ export default function App() {
         <NotchStage />
         <Tools />
         <DayPath />
+        <Why />
         <Plans />
         <Download />
       </main>

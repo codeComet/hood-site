@@ -1,5 +1,5 @@
 import {StrictMode} from 'react';
-import {createRoot} from 'react-dom/client';
+import {createRoot, hydrateRoot} from 'react-dom/client';
 import App from './App';
 import {Stats} from './components/Stats';
 import {Thanks} from './components/Thanks';
@@ -15,8 +15,15 @@ if (page) {
   document.head.insertAdjacentHTML('beforeend', '<meta name="robots" content="noindex" />');
 }
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    {page ?? <App />}
-  </StrictMode>,
-);
+const root = document.getElementById('root')!;
+if (page) {
+  // index.html carries the prerendered home page; these pages replace it.
+  createRoot(root).render(<StrictMode>{page}</StrictMode>);
+} else {
+  hydrateRoot(
+    root,
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
+}

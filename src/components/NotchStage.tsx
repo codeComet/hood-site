@@ -199,10 +199,13 @@ export function NotchStage() {
 
           {/* Title sits between the wallpaper and the notch. */}
           <div ref={titleRef} className="pointer-events-none absolute inset-x-0 top-[50%] text-center md:top-[54%]" style={{opacity: 0}}>
-            <h1 className="font-display text-hero text-white [text-shadow:0_4px_40px_rgb(0_0_0/0.35)]" style={{marginRight: '-0.24em'}}>
-              {hero.title}
+            {/* The kicker sits inside the h1 so the page's main heading says what Hood is, not just its name. */}
+            <h1 className="font-display text-hero text-white [text-shadow:0_4px_40px_rgb(0_0_0/0.35)]">
+              <span className="block" style={{marginRight: '-0.24em'}}>
+                {hero.title}
+              </span>
+              <span className="mt-4 block font-mono text-label text-white/85 uppercase [text-shadow:none]">{hero.kicker}</span>
             </h1>
-            <p className="mt-4 font-mono text-label text-white/85 uppercase">{hero.kicker}</p>
           </div>
 
           {/* The notch, and the panel it opens into. */}
