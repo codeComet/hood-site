@@ -13,13 +13,15 @@ import {onFrame} from '../lib/scroll';
  *   0.12 – 0.36  the pointer glides up to the notch; music starts, the notch widens
  *   0.28 – 0.58  the camera pulls back and the screen settles into the MacBook's lid
  *   0.36 – 0.60  the notch opens into Hood's panel (a real render, clipped open)
- *   0.72 – 1.00  everything lifts away and the base swallows the frame to ink,
- *                which is where the page continues
+ *   then the pin ends and the page scrolls the MacBook away
  *
  * The panel images are Hood's own UI, rendered by the app on a transparent ground.
  */
 
 const STAGE_VH = 440;
+// The pin ends with the MacBook settled (film 0.72), and the page scrolls it
+// away with Tools right behind; the old ink exit left a screen of black.
+const FILM_END = 0.72;
 
 // Panel renders are 860×360 pt: the notch's black shape spans 40–820 × 0–300.
 // The closed notch is 185×38 pt in the middle of that, hence these insets.
@@ -76,7 +78,8 @@ export function NotchStage() {
       lastTime = time;
       const root = rootRef.current;
       if (!root) return;
-      const {p, rect} = pinProgress(root);
+      const {p: raw, rect} = pinProgress(root);
+      const p = clamp(raw * FILM_END);
       if (rect.bottom < 0) return;
 
       // Dust drifts every frame while it's visible.
@@ -108,7 +111,6 @@ export function NotchStage() {
 
       const vw = window.innerWidth;
       const vh = window.innerHeight;
-      const exit = range(p, 0.72, 1);
       const settle = easeOutCubic(range(p, 0, 0.5));
 
       // Veil clears upward.
@@ -117,7 +119,7 @@ export function NotchStage() {
       canvas.style.opacity = String(veil);
 
       // Wallpaper: far layer, slowest.
-      skyRef.current!.style.transform = `translate3d(0, ${lerp(0, -6, p) - exit * 10}vh, 0) scale(${lerp(1.14, 1, settle)})`;
+      skyRef.current!.style.transform = `translate3d(0, ${lerp(0, -6, p)}vh, 0) scale(${lerp(1.14, 1, settle)})`;
 
       // Camera pulls back: the screen shrinks inside the lid, top bezel thinnest.
       const lid = easeOutCubic(range(p, 0.28, 0.58));
@@ -126,8 +128,7 @@ export function NotchStage() {
       const bottom = lid * vh * 0.09;
       const screen = screenRef.current!;
       screen.style.clipPath = `inset(${top}px ${side}px ${bottom}px ${side}px round ${lid * 22}px)`;
-      screen.style.transform = `translate3d(0, ${-exit * 44}vh, 0)`;
-      barRef.current!.style.transform = `translate3d(0, ${top}px, 0)`;
+            barRef.current!.style.transform = `translate3d(0, ${top}px, 0)`;
 
       // The notch: a clipped window onto the full panel render, opened by scroll.
       const open = easeOutCubic(range(p, 0.36, 0.6));
@@ -144,7 +145,8 @@ export function NotchStage() {
       headerRef.current ??= document.getElementById('site-header');
       const header = headerRef.current;
       if (header) {
-        const show = clamp(1 - range(p, 0.03, 0.07) + range(p, 0.9, 0.96));
+        // Back once the MacBook has mostly scrolled away, so it never sits on the Mac's menu bar or panel.
+        const show = clamp(1 - range(p, 0.03, 0.07) + range(vh - rect.bottom, vh * 0.55, vh * 0.75));
         header.style.opacity = String(show);
         header.style.pointerEvents = show < 0.5 ? 'none' : '';
       }
@@ -169,7 +171,7 @@ export function NotchStage() {
       caption.style.transform = `translate3d(0, ${(1 - range(p, 0.58, 0.66)) * 12}px, 0)`;
 
       // The MacBook's base rises with an ink apron and hands over to the page.
-      groundRef.current!.style.transform = `translate3d(0, ${lerp(30, 0, lid) - exit * 96}vh, 0)`;
+      groundRef.current!.style.transform = `translate3d(0, ${lerp(30, 0, lid)}vh, 0)`;
 
       // Readouts.
       hudRef.current!.style.opacity = String(range(p, 0.02, 0.1) * (1 - range(p, 0.62, 0.72)));

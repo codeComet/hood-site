@@ -52,20 +52,23 @@ export const day = {
   eyebrow: 'Your day',
   heading: 'A day with Hood, 09:00 to 18:00.',
   legs: [
-    {time: '09:00', minute: 0, title: 'Standup, joined', body: 'A minute before the call, the notch drops a Join button. One click and you’re in.', image: '/media/hood/drop-join.webp', h: 284, alt: 'The notch showing a Zoom call starting in 58 seconds with a Join button'},
-    {time: '11:30', minute: 150, title: 'Claude asks first', body: 'Your agent wants to run a command. You read it in the notch and press Allow.', image: '/media/hood/drop-approval.webp', h: 444, alt: 'The notch asking to approve a command Claude Code wants to run, with Deny and Allow buttons'},
-    {time: '14:00', minute: 300, title: 'That link from Tuesday', body: '⌃⌥V, type two letters, click. Pasted straight into the app you’re in.', image: '/media/hood/panel-clipboard.webp', h: 720, alt: 'Hood’s clipboard history open under the notch'},
-    {time: '16:30', minute: 450, title: 'One more focus block', body: 'A 25-minute timer ticks beside the notch while the music plays on.', image: '/media/hood/panel-focus.webp', h: 720, alt: 'Hood’s focus timer ring open under the notch'},
+    {time: '09:00', minute: 0, title: 'Standup, joined', body: 'A minute before the call, the notch drops a Join button. One click and you’re in.', image: '/media/hood/drop-join.webp', app: 'Calendar', target: [0.678, 122], h: 284, alt: 'The notch showing a Zoom call starting in 58 seconds with a Join button', points: ['Zoom, Meet and Teams', 'Shows up a minute early', 'One click to join']},
+    {time: '10:30', minute: 90, title: 'Windows, sorted', body: 'Drag a window up to the notch and drop it into halves, thirds or quarters.', image: '/media/hood/panel-snap.webp', app: 'Xcode', target: [0.105, 352], h: 720, alt: 'Hood’s snap layouts under the notch', points: ['Halves, thirds, quarters', 'Drag to the notch', 'No shortcuts to learn']},
+    {time: '12:00', minute: 180, title: 'Claude asks first', body: 'Your agent wants to run a command. You read it in the notch and press Allow.', image: '/media/hood/drop-approval.webp', app: 'Terminal', dark: true, target: [0.776, 263], h: 444, alt: 'The notch asking to approve a command Claude Code wants to run, with Deny and Allow buttons', points: ['Claude Code hook', 'Allow, deny or always allow', 'See the exact command']},
+    {time: '13:30', minute: 270, title: 'That link from Tuesday', body: '⌃⌥V, type two letters, click. Pasted straight into the app you’re in.', image: '/media/hood/panel-clipboard.webp', app: 'Mail', target: [0.3, 270], h: 720, alt: 'Hood’s clipboard history open under the notch', points: ['⌃⌥V from anywhere', 'Searchable history', 'Pins never expire']},
+    {time: '15:00', minute: 360, title: 'Still under the limit', body: 'ChatGPT and Claude plan limits in one glance, with what’s left and when it resets.', image: '/media/hood/panel-usage.webp', app: 'Safari', target: [0.5, 300], h: 720, alt: 'Hood’s AI usage meters under the notch', points: ['Claude and ChatGPT', 'What’s left', 'When it resets']},
+    {time: '16:30', minute: 450, title: 'One more focus block', body: 'A 25-minute timer ticks beside the notch while the music plays on.', image: '/media/hood/panel-focus.webp', app: 'Notes', target: [0.335, 357], h: 720, alt: 'Hood’s focus timer ring open under the notch', points: ['25-minute Pomodoro', 'Keeps ticking when closed', 'Music plays on']},
   ],
 };
 
 export const plans = {
   eyebrow: 'Plans',
   heading: 'Try everything. Pay once.',
+  note: 'Prices in USD. Tax is added at checkout where it applies.',
   items: [
-    {name: 'Free trial', value: '14', unit: 'days', lines: ['Every tool unlocked', 'No account, no card', 'Works offline'], cta: 'Download the trial', href: '#download'},
+    {name: 'Free trial', value: '14', unit: 'days free', blurb: 'The full app, no strings.', lines: ['Every tool unlocked', 'No account, no card', 'Works offline'], cta: 'Download the trial', href: '#download'},
     // shortcut: points at the download until the Polar checkout exists; swap in the checkout URL then.
-    {name: 'License', value: '$20', unit: 'one time', lines: ['Pay once, no subscription', 'Every tool included', 'License key by email'], cta: 'Get Hood for $20', href: '#download', featured: true},
+    {name: 'License', value: '$20', unit: 'one time', blurb: 'Keep Hood after the trial.', lines: ['Pay once, no subscription', 'Every tool included', 'License key by email'], cta: 'Get Hood for $20', href: '#download', featured: true},
   ],
 };
 
