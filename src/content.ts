@@ -132,7 +132,47 @@ export const impressum = {
     ['Email', 'hello@devbishal.com'],
     ['Business', 'Development and sale of the macOS app Hood'],
     ['VAT ID', 'ATU83893057'],
+    ['Trade', 'Services in automatic data processing and information technology (free trade)'],
+    ['Member of', 'Wirtschaftskammer Oberösterreich, Fachgruppe UBIT'],
+    ['Trade authority', 'Magistrat der Stadt Linz'],
+    ['Trade regulations', 'Gewerbeordnung, available at ris.bka.gv.at'],
   ] as [string, string][],
   purpose: 'This website informs about the macOS app Hood and offers it for download and purchase.',
   payments: 'Purchases are processed by Polar Software Inc. (polar.sh) as merchant of record.',
+};
+
+/** /privacy: the privacy policy (GDPR). Keep in step with what the site and the app actually send. */
+export const privacy = {
+  updated: '22 December 2026',
+  sections: [
+    {title: 'Who is responsible', body: [
+      'Redwan Alam Bishal, Froschberg 7, 4020 Linz, Austria, hello@devbishal.com. Write to this address for anything about your data.',
+    ]},
+    {title: 'This website', body: [
+      'The site runs on a server rented from Hostinger and is delivered through Cloudflare, which protects and speeds it up. Like any web server, they process your IP address and basic request details to deliver the pages. Cloudflare is a US company certified under the EU-US Data Privacy Framework.',
+      'There are no cookies, no analytics and no tracking. When you download Hood, the server adds one to a counter for that day and version. It does not store your IP address or anything else about you.',
+      'Fonts are loaded from Google Fonts, so your browser sends your IP address to Google when the page loads.',
+      'Legal basis: our legitimate interest in running a secure, working website (Art. 6(1)(f) GDPR).',
+    ]},
+    {title: 'Buying Hood', body: [
+      'Purchases are handled by Polar Software Inc. (polar.sh) as merchant of record. Polar collects your name, email, billing address and payment details and processes them under its own privacy policy. I receive your name, email and order details from Polar to issue your license and help you if something goes wrong.',
+      'Legal basis: performing the purchase contract (Art. 6(1)(b) GDPR). Order records are kept for seven years, as Austrian tax law requires.',
+    ]},
+    {title: 'Email', body: [
+      'If you email me, I use your address and message only to reply, and delete them once the conversation is done unless they belong to an order.',
+    ]},
+    {title: 'The Hood app', body: [
+      'Hood works on your Mac. Your clipboard history, calendar, screenshots, Claude Code activity and settings stay on your Mac and are never sent to me. The app has no analytics and no crash reporting. It only goes online for the following:',
+      'License: when you activate a key and about once a day after, Hood sends the key and your Mac’s name to Polar to confirm the activation.',
+      'Updates: Hood checks hood.devbishal.com for new versions. This sends your IP address and nothing else.',
+      'Weather: the city you enter is turned into coordinates by Apple, and those coordinates are sent to MET Norway (api.met.no) for the forecast.',
+      'Lyrics: the title and artist of the song playing are sent to LRCLIB (lrclib.net) to find lyrics.',
+      'Translation: on macOS 15 and later Apple translates on your Mac. If you add your own OpenAI key, the text you translate is sent to OpenAI. Ollama runs on your Mac.',
+      'GitHub: only if you add a GitHub token, Hood asks the GitHub API for your issues and pull requests.',
+    ]},
+    {title: 'Your rights', body: [
+      'You can ask for access to, correction or deletion of your data, restrict or object to its processing, and ask for a copy to take elsewhere. Write to hello@devbishal.com.',
+      'You can also complain to the Austrian Data Protection Authority (Datenschutzbehörde, Barichgasse 40–42, 1030 Vienna, dsb.gv.at).',
+    ]},
+  ],
 };

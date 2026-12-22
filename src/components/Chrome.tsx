@@ -65,6 +65,9 @@ export function Footer() {
         <a href="/impressum" className="hover:text-white">
           Impressum
         </a>
+        <a href="/privacy" className="hover:text-white">
+          Privacy
+        </a>
         <a href="#top" onClick={(e) => go(e)} className="hover:text-white">
           Back to the notch ↑
         </a>

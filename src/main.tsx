@@ -2,7 +2,7 @@ import {StrictMode} from 'react';
 import {createRoot, hydrateRoot} from 'react-dom/client';
 import App from './App';
 import {Stats} from './components/Stats';
-import {Impressum} from './components/Impressum';
+import {Impressum, Privacy} from './components/Impressum';
 import {Thanks} from './components/Thanks';
 import './index.css';
 
@@ -10,9 +10,9 @@ import './index.css';
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 const path = location.pathname;
-const page = path.startsWith('/thanks') ? <Thanks /> : path.startsWith('/stats') ? <Stats /> : path.startsWith('/impressum') ? <Impressum /> : null;
+const page = path.startsWith('/thanks') ? <Thanks /> : path.startsWith('/stats') ? <Stats /> : path.startsWith('/impressum') ? <Impressum /> : path.startsWith('/privacy') ? <Privacy /> : null;
 if (page) {
-  document.title = path.startsWith('/stats') ? 'Hood · Downloads' : path.startsWith('/impressum') ? 'Hood · Impressum' : 'Thanks for buying Hood';
+  document.title = path.startsWith('/stats') ? 'Hood · Downloads' : path.startsWith('/impressum') ? 'Hood · Impressum' : path.startsWith('/privacy') ? 'Hood · Privacy' : 'Thanks for buying Hood';
   document.head.insertAdjacentHTML('beforeend', '<meta name="robots" content="noindex" />');
 }
 
