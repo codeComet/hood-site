@@ -150,8 +150,7 @@ export const privacy = {
     ]},
     {title: 'This website', body: [
       'The site runs on a server rented from Hostinger and is delivered through Cloudflare, which protects and speeds it up. Like any web server, they process your IP address and basic request details to deliver the pages. Cloudflare is a US company certified under the EU-US Data Privacy Framework.',
-      'There are no cookies, no analytics and no tracking. When you download Hood, the server adds one to a counter for that day and version. It does not store your IP address or anything else about you.',
-      'Fonts are loaded from Google Fonts, so your browser sends your IP address to Google when the page loads.',
+      'There are no cookies, no analytics, no tracking and no third-party embeds; even the fonts are served from this server. When you download Hood, the server adds one to a counter for that day and version. It does not store your IP address or anything else about you.',
       'Legal basis: our legitimate interest in running a secure, working website (Art. 6(1)(f) GDPR).',
     ]},
     {title: 'Buying Hood', body: [
@@ -163,7 +162,7 @@ export const privacy = {
     ]},
     {title: 'The Hood app', body: [
       'Hood works on your Mac. Your clipboard history, calendar, screenshots, Claude Code activity and settings stay on your Mac and are never sent to me. The app has no analytics and no crash reporting. It only goes online for the following:',
-      'License: when you activate a key and about once a day after, Hood sends the key and your Mac’s name to Polar to confirm the activation.',
+      'License: when you activate a key and about once a day after, Hood sends the key to Polar to confirm the activation.',
       'Updates: Hood checks hood.devbishal.com for new versions. This sends your IP address and nothing else.',
       'Weather: the city you enter is turned into coordinates by Apple, and those coordinates are sent to MET Norway (api.met.no) for the forecast.',
       'Lyrics: the title and artist of the song playing are sent to LRCLIB (lrclib.net) to find lyrics.',
