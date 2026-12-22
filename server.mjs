@@ -75,7 +75,7 @@ async function file(req, res, path, counted = true) {
       return res.end();
     }
   }
-  // Unknown paths get the app, which renders /thanks and /stats itself.
+  // Unknown paths get the app, which renders /thanks, /stats and /impressum itself.
   if (!info) {
     full = join(ROOT, 'index.html');
     info = await stat(full);
@@ -83,7 +83,7 @@ async function file(req, res, path, counted = true) {
   const ext = extname(full);
   const headers = {'Content-Type': TYPES[ext] ?? 'application/octet-stream', 'Content-Length': info.size, 'Accept-Ranges': 'bytes'};
   // The thank-you page and the dashboard stay out of search results.
-  if (/^\/(thanks|stats)\b/.test(path)) headers['X-Robots-Tag'] = 'noindex';
+  if (/^\/(thanks|stats|impressum)\b/.test(path)) headers['X-Robots-Tag'] = 'noindex';
   if (path.startsWith('/assets/')) headers['Cache-Control'] = 'public, max-age=31536000, immutable';
   else if (ext === '.dmg') headers['Cache-Control'] = 'no-store'; // every download must reach this server to be counted
   else headers['Cache-Control'] = 'public, max-age=300';

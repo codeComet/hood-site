@@ -62,6 +62,9 @@ export function Footer() {
         <a href={`mailto:${brand.email}`} className="hover:text-white">
           {brand.email}
         </a>
+        <a href="/impressum" className="hover:text-white">
+          Impressum
+        </a>
         <a href="#top" onClick={(e) => go(e)} className="hover:text-white">
           Back to the notch ↑
         </a>

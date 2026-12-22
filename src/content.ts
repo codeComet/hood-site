@@ -123,3 +123,16 @@ export const thanks = {
     'Lost your key or need help? Email hello@devbishal.com and include your order email.',
   ],
 };
+
+/** /impressum: legal notice required in Austria (§5 ECG, §25 MediaG). */
+export const impressum = {
+  rows: [
+    ['Owner and publisher', 'Redwan Alam Bishal'],
+    ['Address', 'Froschberg 7, 4020 Linz, Austria'],
+    ['Email', 'hello@devbishal.com'],
+    ['Business', 'Development and sale of the macOS app Hood'],
+    ['VAT ID', 'ATU83893057'],
+  ] as [string, string][],
+  purpose: 'This website informs about the macOS app Hood and offers it for download and purchase.',
+  payments: 'Purchases are processed by Polar Software Inc. (polar.sh) as merchant of record.',
+};
