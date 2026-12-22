@@ -4,13 +4,13 @@
     <title>Hood</title>
     <link>https://hood.devbishal.com/appcast.xml</link>
     <item>
-      <title>Hood 0.5.2</title>
-      <pubDate>Mon, 21 Dec 2026 23:09:51 +0000</pubDate>
-      <sparkle:version>0.5.2</sparkle:version>
-      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <title>Hood 0.5.3</title>
+      <pubDate>Tue, 22 Dec 2026 16:09:48 +0000</pubDate>
+      <sparkle:version>0.5.3</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Translate now works out of the box with Apple&#39;s built-in translation on macOS 15 and later, with no key or account. OpenAI and Ollama are still one click away for other languages.</p><p>All your keys and accounts (Claude Code, GitHub, translation) now live together in Settings → Connections.</p>]]></description>
-      <enclosure url="https://hood.devbishal.com/updates/Hood-0.5.2.dmg" type="application/octet-stream" sparkle:edSignature="kVUBF/ZMRJw6tjJ/MpY+ihAhx2oS4BrDcD0EV6KF5hmldkE2pFLTcuB5Qs9Lt/iEfzI9ZrWM1uU5c2D1kzPZDg==" length="5526019" />
+      <description><![CDATA[<p>Privacy: license activation now sends a generic device label instead of your Mac’s name.</p>]]></description>
+      <enclosure url="https://hood.devbishal.com/updates/Hood-0.5.3.dmg" type="application/octet-stream" sparkle:edSignature="b+VCGz6Ew7IQXmuWHmnvUplUsSVGFYuYyxf4+lPqzhj+mOZZA4pykSQ1tJkmA2bPgHRwi5kvhk5m53LK6Mw6Bg==" length="5525600" />
     </item>
   </channel>
 </rss>

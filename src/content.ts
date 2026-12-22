@@ -7,8 +7,8 @@ export const brand = {
   name: 'Hood',
   wordmark: 'HOOD',
   email: 'hello@devbishal.com',
-  version: '0.5.2',
-  download: '/download/Hood-0.5.2.dmg',
+  version: '0.5.3',
+  download: '/download/Hood-0.5.3.dmg',
   downloadSize: '5.3 MB',
   buyUrl: 'https://buy.polar.sh/polar_cl_jKa7bXRnp392qfAVhmGb3NNxNgbNYX5hm5EHq2Lhd4F',
 };

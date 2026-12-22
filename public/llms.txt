@@ -7,7 +7,7 @@ Hood is made by codeComet, a one-developer studio in Austria. It runs on macOS 1
 ## Product
 
 - [Hood home page](https://hood.devbishal.com/): what Hood does, a walkthrough of a working day, why Hood, pricing and download
-- [Download Hood 0.5.2](https://hood.devbishal.com/download/Hood-0.5.2.dmg): universal DMG, 5.3 MB, includes the 14-day trial
+- [Download Hood 0.5.3](https://hood.devbishal.com/download/Hood-0.5.3.dmg): universal DMG, 5.3 MB, includes the 14-day trial
 - [Pricing](https://hood.devbishal.com/#plans): 14-day free trial with every tool, then a $20 one-time license
 
 ## Tools
